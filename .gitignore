@@ -4,6 +4,10 @@ chinese_flashcards.ipynb
 chinese_out.csv
 .DS_Store
 
+# chinese_utilities data files (untracked; keep out of version control)
+chinese_utilities/*.csv
+chinese_utilities/*.md
+
 # Code Workspace
 *.code-workspace
 
