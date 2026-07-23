@@ -1,0 +1,17 @@
+# Core Pydantic
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# For LLM examples
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Email validation (optional but commonly used)
+email-validator>=2.0.0
+
+# For Jupyter notebooks
+jupyter>=1.0.0
+ipython>=8.0.0
+
+# For better .env file handling
+python-dotenv>=1.0.0
