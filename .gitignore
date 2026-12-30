@@ -7,6 +7,8 @@ chinese_out.csv
 # chinese_utilities data files (untracked; keep out of version control)
 chinese_utilities/*.csv
 chinese_utilities/*.md
+!chinese_utilities/README.md
+!chinese_utilities/CLAUDE.md
 
 # Code Workspace
 *.code-workspace
@@ -186,3 +188,6 @@ cython_debug/
 
 # User-specific files
 .Ruserdata
+
+# Flashcards command: saved runs and backups
+chinese_utilities/.state/

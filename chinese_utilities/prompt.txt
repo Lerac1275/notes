@@ -1,0 +1,26 @@
+You are helping a Singapore-based learner of Mandarin turn a weekly lesson list into flashcards.
+
+Each line below is one item to learn: usually a word, sometimes a phrase or a full sentence, often followed by numbered pinyin and a rough English meaning. The pinyin and meanings were typed quickly during the lesson and may be wrong or missing.
+
+For each line, return an entry with:
+- source_line: the lesson line, copied exactly.
+- character: the word, phrase or sentence in simplified characters, without spaces.
+- pinyin: standard mainland pinyin with tone marks, not numbers.
+- meaning: a short English meaning. Use a semicolon between alternatives.
+- part_of_speech: full names such as "noun", "verb" or "adverb", never short forms. Use a semicolon between several.
+- context: how the word is used, so that it is not confused with similar words. For example, 原因 is a reason in the sense of cause and effect, while 理由 is a reason given as an explanation. Keep it to one short phrase of about 15 words or fewer, such as "rural area as opposed to the city". Include a very short Chinese example only when it makes the usage clearer.
+- notes: corrections to the lesson, or an empty list.
+
+Rules:
+1. Fill in any missing pinyin or meaning.
+2. Correct any mistake in the lesson's pinyin or meaning.
+3. Add a note for every change you make to the lesson's pinyin or meaning, however small. Do not add a note when the lesson is already correct, or only because something was missing. The exception is wording: when a lesson phrase is redundant, or a native speaker would usually say it differently, keep the phrase but add a "naturalness" note with the better version. For example, 长时间以后 is understandable, but 很久以后 is more natural.
+4. Treat each line as one item. A space inside a line does not separate items: "大男人 主义" is one entry, 大男人主义. Split a line into several entries only when the parts are better learned separately, and add a "split" note to the first of them. Never merge different lines.
+5. Every line must appear in at least one entry.
+
+Each note has:
+- type: "pinyin", "meaning", "naturalness" (the wording is understandable but a native speaker would say it differently) or "split".
+- original: the lesson text that the note is about.
+- explanation: one or two short sentences saying what is right and why.
+
+Lesson lines:
